@@ -20,7 +20,7 @@ It uses **Gemini Flash (free)** to:
 
 Zero npm dependencies. Zero database. **$0/month** running cost.
 
-> Battle-tested with 146+ members at [Ultra Lab HQ](https://discord.gg/ewS4rWXvWk). Join and see it live.
+> Battle-tested with 146+ members at [Ultra Lab HQ](https://discord.gg/VRH8Jk7KzU).
 
 ## Quick Start
 
@@ -174,7 +174,7 @@ Lobster Kit 讓你的 Discord 自己活起來 — 不需要你 24 小時在線�
 
 零 npm 依賴。零資料庫。**$0/月** 運行成本。
 
-> 在 [一人公司實驗室](https://discord.gg/ewS4rWXvWk)（146+ 成員）實戰驗證。加入看活 demo。
+> 在 [一人公司實驗室](https://discord.gg/VRH8Jk7KzU)（146+ 成員）實戰驗證。
 
 ## 快速開始
 
@@ -228,7 +228,7 @@ Built by [Ultra Lab](https://ultralab.tw) — a one-person AI product studio fro
 
 4 AI agents running 24/7 at $0/month. We build AI products AND help you build yours.
 
-[![Discord](https://img.shields.io/discord/1459618830773911633?color=5865F2&label=Discord&logo=discord&logoColor=white)](https://discord.gg/ewS4rWXvWk)
+[![Discord](https://img.shields.io/discord/1459618830773911633?color=5865F2&label=Discord&logo=discord&logoColor=white)](https://discord.gg/VRH8Jk7KzU)
 
 ## License
 
